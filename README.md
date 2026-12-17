@@ -1,7 +1,7 @@
 
 # Hi there! I'm Lucía 👋
 
-I'm a researcher with a background in microbial ecology
+I'm a biotechnologist and researcher with a background in microbial ecology
 and environmental genomics, currently completing my PhD
 and pursuing an MSc in Bioinformatics.
 
