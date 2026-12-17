@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**lcabelloaleman/lcabelloaleman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there! I'm Lucía 👋
 
-Here are some ideas to get you started:
+I'm a researcher with a background in microbial ecology
+and environmental genomics, currently completing my PhD
+and pursuing an MSc in Bioinformatics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm particularly interested in computational biology,
+microbiome analysis and reproducible bioinformatics workflows.
+
+## 🛠️ Languages and tools
+
+- **Programming:** R, Python, Bash
+- **Computing:** Linux, HPC, SLURM
+- **Bioinformatics:** QIIME 2, DADA2, PICRUSt2, Galaxy, DESeq2
+- **Data analysis and visualization:** Shiny, R Markdown
+
+## 🔬 Research interests
+
+- Microbiome analysis
+- Metagenomics
+- Microbial functional prediction
+- Statistical modelling
+- Environmental genomics
+
+## 💻 Career interests
+
+Open to remote opportunities in bioinformatics,
+computational biology and biological data analysis.
