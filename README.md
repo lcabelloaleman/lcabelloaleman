@@ -11,9 +11,9 @@ microbiome analysis and reproducible bioinformatics workflows.
 ## 🛠️ Languages and tools
 
 - **Programming:** R, Python, Bash
-- **Computing:** Linux, HPC, SLURM
+- **Computing:** Linux, macOS, HPC, SLURM
 - **Bioinformatics:** QIIME 2, DADA2, PICRUSt2, Galaxy, DESeq2
-- **Data analysis and visualization:** Shiny, R Markdown
+- **Data analysis and visualization:** ggplot2, Shiny, R Markdown
 
 ## 🔬 Research interests
 
